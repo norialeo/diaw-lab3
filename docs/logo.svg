@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <title>Sistema de Matrículas</title>
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f4e8c"/>
+      <stop offset="1" stop-color="#123562"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="224" height="224" rx="48" fill="url(#fundo)"/>
+  <!-- folha de matrícula -->
+  <rect x="62" y="92" width="116" height="104" rx="10" fill="#ffffff"/>
+  <rect x="80" y="118" width="54" height="8" rx="4" fill="#9fb3cc"/>
+  <rect x="80" y="138" width="80" height="8" rx="4" fill="#9fb3cc"/>
+  <rect x="80" y="158" width="66" height="8" rx="4" fill="#9fb3cc"/>
+  <!-- capelo -->
+  <polygon points="120,40 196,72 120,104 44,72" fill="#f2b632"/>
+  <path d="M82 86 v22 c0 10 17 18 38 18 s38 -8 38 -18 v-22 l-38 16 z" fill="#e0a21f"/>
+  <line x1="190" y1="75" x2="190" y2="110" stroke="#f2b632" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="190" cy="114" r="6" fill="#f2b632"/>
+  <!-- selo de confirmação -->
+  <circle cx="170" cy="182" r="26" fill="#2fa36b" stroke="#ffffff" stroke-width="5"/>
+  <polyline points="158,182 167,191 183,173" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

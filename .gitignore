@@ -1,0 +1,29 @@
+# Segredos e variáveis de ambiente locais (nunca versionar)
+.env
+.env.*
+!.env.example
+
+# Back-end (Maven / Spring Boot)
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+hs_err_pid*
+
+# Front-end (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+npm-debug.log*
+
+# IDEs e sistema operacional
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+.DS_Store
+Thumbs.db
