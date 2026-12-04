@@ -142,6 +142,12 @@ Uma universidade pretende informatizar seu sistema de matrículas. A secretaria 
 
 ---
 
+## 🧱 Projeto Estrutural
+
+O diagrama de classes da primeira versão está em [`docs/diagramas/v1/diagrama-de-classes.md`](docs/diagramas/v1/diagrama-de-classes.md). O projeto Spring Boot foi criado em [`backend/`](backend) com as classes de domínio, seus atributos e os *stubs* dos métodos modelados (pacote `br.pucminas.matriculas.model`).
+
+---
+
 ## 🛠 Tecnologias Utilizadas
 
 * **Linguagem:** Java – JDK 25
