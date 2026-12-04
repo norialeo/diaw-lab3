@@ -148,6 +148,12 @@ O diagrama de classes da primeira versão está em [`docs/diagramas/v1/diagrama-
 
 ---
 
+## 🔐 Autenticação
+
+Login obrigatório para alunos, professores e secretaria (`POST /api/auth/login`). A senha é validada contra o hash **BCrypt** armazenado no MongoDB e, se estiver correta, a API devolve um token **JWT** que deve ser enviado no cabeçalho `Authorization: Bearer <token>`. Cada rota da API exige o perfil adequado (`ALUNO`, `PROFESSOR` ou `SECRETARIA`).
+
+---
+
 ## 🛠 Tecnologias Utilizadas
 
 * **Linguagem:** Java – JDK 25

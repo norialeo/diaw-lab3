@@ -1,18 +1,22 @@
 package br.pucminas.matriculas.model;
 
-import java.util.ArrayList;
-import java.util.List;
-
 import org.springframework.data.mongodb.core.mapping.Document;
 
+/**
+ * Professor responsável por disciplinas. Consulta os alunos matriculados em cada uma delas.
+ */
 @Document(collection = "professores")
 public class Professor extends Usuario {
 
-    private List<Disciplina> disciplinas = new ArrayList<>();
-
-    public List<Aluno> consultarAlunosMatriculados(Disciplina disciplina) {
-        throw new UnsupportedOperationException("Não implementado");
+    public Professor() {
     }
 
-    public List<Disciplina> getDisciplinas() { return disciplinas; }
+    public Professor(String nome, String login, String senha) {
+        super(nome, login, senha);
+    }
+
+    @Override
+    public Perfil getPerfil() {
+        return Perfil.PROFESSOR;
+    }
 }
