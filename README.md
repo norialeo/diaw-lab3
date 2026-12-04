@@ -352,6 +352,38 @@ Acesse `http://localhost:5173`.
 3. O **professor** entra e vê os alunos matriculados em cada disciplina.
 4. Ao fim do período, a secretaria encerra as matrículas: disciplinas com 3 ou mais alunos ficam ativas e as demais são canceladas, com estorno.
 
+### 📸 Telas do protótipo
+
+Capturas tiradas com o sistema rodando no MongoDB Atlas e os dados de demonstração.
+
+**Login**
+
+<img src="docs/prints/01-login.png" alt="Tela de login" width="800px">
+
+**Secretaria – currículos semestrais**
+
+<img src="docs/prints/02-secretaria-curriculos.png" alt="Currículos semestrais" width="800px">
+
+**Secretaria – disciplinas do currículo**
+
+<img src="docs/prints/03-secretaria-disciplinas.png" alt="Disciplinas do currículo" width="800px">
+
+**Secretaria – alunos**
+
+<img src="docs/prints/04-secretaria-alunos.png" alt="Cadastro de alunos" width="800px">
+
+**Aluno – matrícula (4 obrigatórias + 2 optativas)**
+
+<img src="docs/prints/05-aluno-matricula.png" alt="Matrícula do aluno" width="800px">
+
+**Aluno – cobranças**
+
+<img src="docs/prints/06-aluno-cobrancas.png" alt="Cobranças do aluno" width="800px">
+
+**Professor – alunos matriculados por disciplina**
+
+<img src="docs/prints/07-professor-disciplinas.png" alt="Disciplinas do professor" width="800px">
+
 ### 🔌 Exemplo de uso da API
 ```bash
 curl -X POST http://localhost:8080/api/auth/login \
