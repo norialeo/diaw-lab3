@@ -20,6 +20,8 @@ import br.pucminas.matriculas.repository.SecretariaRepository;
 @Service
 public class UsuarioService {
 
+    public static final int TAMANHO_MINIMO_SENHA = 6;
+
     private final AlunoRepository alunoRepository;
     private final ProfessorRepository professorRepository;
     private final SecretariaRepository secretariaRepository;
@@ -64,6 +66,23 @@ public class UsuarioService {
 
     public String codificarSenha(String senha) {
         return passwordEncoder.encode(senha);
+    }
+
+    /**
+     * Define a senha do usuário (guardada como hash). No cadastro a senha é obrigatória;
+     * na edição, senha em branco mantém a atual.
+     */
+    public void definirSenha(Usuario usuario, String senha, boolean obrigatoria) {
+        if (senha == null || senha.isBlank()) {
+            if (obrigatoria) {
+                throw new RegraNegocioException("Informe a senha.");
+            }
+            return;
+        }
+        if (senha.length() < TAMANHO_MINIMO_SENHA) {
+            throw new RegraNegocioException("A senha deve ter pelo menos " + TAMANHO_MINIMO_SENHA + " caracteres.");
+        }
+        usuario.setSenha(passwordEncoder.encode(senha));
     }
 
     public static String normalizarLogin(String login) {
